@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez notre boutique et nos produits.">
+    <title>Notre Boutique | Bienvenue</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{font-family:Arial,Helvetica,sans-serif;background:#f8fafc;color:#172033}
+        header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 8%;background:#fff}
+        .logo{font-size:23px;font-weight:800;color:#2563eb;letter-spacing:-.5px}
+        nav a{margin-left:26px;text-decoration:none;color:#475569;font-size:14px}
+        nav a:hover{color:#2563eb}
+        .hero{min-height:calc(100vh - 76px);display:grid;place-items:center;text-align:center;padding:70px 22px;background:radial-gradient(circle at 15% 20%,#dbeafe 0,transparent 32%),linear-gradient(135deg,#f1f7ff,#fff 65%)}
+        .hero-content{max-width:790px}
+        .badge{display:inline-block;padding:9px 17px;border-radius:30px;background:#dbeafe;color:#1d4ed8;font-size:13px;font-weight:700;margin-bottom:25px}
+        h1{font-size:clamp(38px,6vw,66px);line-height:1.12;letter-spacing:-2px;color:#0f172a;margin-bottom:24px}
+        h1 span{color:#2563eb}
+        .hero p{max-width:650px;margin:0 auto 34px;color:#64748b;font-size:17px;line-height:1.8}
+        .btn{display:inline-block;padding:15px 27px;background:#2563eb;color:#fff;text-decoration:none;border-radius:9px;font-weight:700;transition:.2s}
+        .btn:hover{background:#1d4ed8;transform:translateY(-2px)}
+        footer{text-align:center;padding:23px;background:#fff;color:#94a3b8;font-size:13px}
+        @media(max-width:600px){header{padding:0 5%}.logo{font-size:19px}nav a{margin-left:12px;font-size:12px}.hero p{font-size:15px}h1{letter-spacing:-1px}}
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">Notre Boutique.</div>
+    <nav>
+        <a href="/">Accueil</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge">Bienvenue chez nous</span>
+            <h1>Découvrez une nouvelle façon de <span>faire vos achats.</span></h1>
+            <p>Nous vous proposons des produits de qualité, sélectionnés avec soin pour répondre à vos besoins. Découvrez notre univers et profitez d'une expérience d'achat simple et agréable.</p>
+            <a class="btn" href="#contact">Nous contacter</a>
+        </div>
+    </section>
+</main>
+
+<footer id="contact">© 2026 Notre Boutique. Tous droits réservés.</footer>
+</body>
+</html>
